@@ -1,0 +1,15 @@
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: lab(57.5% 93.06 -51.48 / 0.214);
+}
+
+button{
+    width: 8vw;
+    height:4vh ;
+    border-radius: 10px;
+}
+
+
